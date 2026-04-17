@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 3 Part 2 — Thunder</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 640px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      color: #222;
+      background: #fafafa;
+    }
+    h1 { font-weight: 500; }
+    p  { line-height: 1.5; }
+    button {
+      font-size: 1rem;
+      padding: 0.7rem 1.3rem;
+      margin: 0.3rem 0.3rem 0.3rem 0;
+      border: 1px solid #555;
+      background: #fff;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover { background: #eee; }
+    .row { margin: 1rem 0; }
+    code { background: #f0f0f0; padding: 0.1rem 0.3rem; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h1>Thunder</h1>
+  <p>
+    A procedural thunder clap based on Andy Farnell's <em>Designing Sound</em>
+    approach: an optional sharp <strong>crack</strong>, a sweeping low-frequency
+    <strong>rumble</strong> with a multi-peak rolling envelope, and an
+    atmospheric <strong>feedback delay</strong> for distance and reverberation.
+  </p>
+
+  <div class="row">
+    <button id="distantBtn">🌩️ Distant Thunder</button>
+    <button id="closeBtn">⚡ Close Thunder</button>
+  </div>
+
+  <div class="row">
+    <button id="rainBtn">Rain On</button>
+    <button id="stopBtn">Stop Everything</button>
+  </div>
+
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>
